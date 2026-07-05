@@ -1,0 +1,6 @@
+{
+  "name": "VANGUARD Blender Store",
+  "description": "A high-performance cinematic storefront for Blender project files with secure server-side file management, Stripe checkout integration, and an owner administration panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
